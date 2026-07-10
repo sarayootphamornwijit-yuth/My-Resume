@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bar {
+    background-color: #9fb2bd;
+}
+
+.container {
+    margin: 0 auto;
+    background-color: #9fb2bd;
+}
+
+.resume {
+    display: grid;
+    grid-template-columns: 47% 53%;
+    margin: 0 auto;
+    width: 21cm;
+    height: 29.7cm;
+    padding: 1.5cm;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.content-left {
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+    position: relative;
+    display: table-cell;
+}
+
+.content-left::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    width: 1px;
+    background-color: #9fb2bd;
+    height: 95%;
+    top: 0;
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+}
+
+.image img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile {
+    margin-top: 2rem;
+}
+
+.profile h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.profile p {
+    margin-top: .5rem;
+    font-size: 14px;
+    width: 90%;
+    justify-content: center;
+}
+
+
+
+.contact-section {
+    margin-top: 2rem;
+    font-family: 'Open Sans', sans-serif;
+    max-width: 100%;
+}
+
+.contact-section h2 {
+    margin: 0.8rem 0;
+    font-size: 16px;
+}
+
+.contact-item {
+    margin: 1rem 0 0 0;
+}
+
+.contact-item i {
+    font-size: 14px;
+    color: #292a2a;
+    margin-right: 0.5rem;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: black;
+}
+
+.contact-item p {
+    margin: 0.5rem 0 0 1.5rem;
+    font-size: 12px;
+
+}
+
+span {
+    display: block;
+    padding: .2rem 0;
+}
+
+.content-right {
+    margin-left: 2rem;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.my-name h1 {
+    font-size: 25px;
+}
+
+.my-name span {
+    font-size: 14px;
+}
+
+.my-project {
+    margin-top: 3rem;
+}
+
+.my-project h2 {
+    font-size: 16px;
+}
+
+.my-project p {
+    font-size: 14px;
+    margin: .5rem 0;
+}
+
+.my-project ul {
+    margin-left: 1.2rem;
+    font-size: 14px;
+
+}
+
+.my-project ul>li {
+    margin: 0.3rem 0;
+    letter-spacing: 0.5px;
+    padding: .45rem 0;
+}
+
+.my-education {
+    margin-top: 2rem;
+}
+
+.my-education h2 {
+    font-size: 16px;
+    margin-bottom: .5rem;
+}
+
+.my-education ul {
+    margin-left: 1.2rem;
+    font-size: 14px;
+}
+
+.my-education ul>li {
+    letter-spacing: 0.5px;
+    padding: .2rem 0;
+}
+
+.skills {
+    margin-top: 2rem;
+}
+
+.skills h2 {
+    font-size: 16px;
+    margin-bottom: .5rem;
+}
+
+.skills ul {
+    margin-left: 1.2rem;
+    font-size: 14px;
+}
+
+.skills ul>li {
+    letter-spacing: 0.5px;
+    padding: .2rem 0;
+    ;
+}
